@@ -250,6 +250,9 @@ You can also quickly try it out using Google Colab by clicking on the icon.
 - [Pitch SAS Implementation.ipynb](https://github.com/JSBSim-Team/jsbsim/blob/master/examples/python/Pitch%20SAS%20Implementation.ipynb) implement a pitch Stability Augmentation Systen (SAS) to improve the pitch damping of an A4 fighter.
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JSBSim-Team/jsbsim/blob/master/examples/python/Pitch%20SAS%20Implementation.ipynb)
 
+- [F-16 Rudder Kick and Yaw Damper.ipynb](https://github.com/JSBSim-Team/jsbsim/blob/master/examples/python/F-16%20Rudder%20Kick%20and%20Yaw%20Damper.ipynb) fly the F-16 through a climb, a turn and an acceleration to Mach 1.2 in altitude hold, then compare a rudder kick with and without the yaw damper.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JSBSim-Team/jsbsim/blob/master/examples/python/F-16%20Rudder%20Kick%20and%20Yaw%20Damper.ipynb)
+
 # Contributing Source Code Changes
 
 If you would like to contribute source code changes please take a look at the [Contributing Source Code Changes to JSBSim](https://github.com/JSBSim-Team/jsbsim/wiki/Contributing-Source-Code-Changes-to-JSBSim) Wiki page for instructions on how to go about contributing.
