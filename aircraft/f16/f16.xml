@@ -722,7 +722,6 @@
     <min>-1</min>
     <max>1</max>
      </clipto>
-     <output>fcs/rudder-pos-norm</output>
    </pid>
 
    <summer name="fcs/yaw-scheduler">
