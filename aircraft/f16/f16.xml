@@ -396,15 +396,6 @@
     </clipto>
    </summer>
 
-   <aerosurface_scale name="fcs/aileron-control">
-    <input>fcs/roll-rate-command</input>
-    <range>
-     <min>-0.375</min>
-     <max>0.375</max>
-    </range>
-    <output>fcs/aileron-pos-rad</output>
-   </aerosurface_scale>
-
    <!--
      - FBW override swich
      -->
@@ -429,6 +420,15 @@
     </traverse>
     <output>fcs/left-aileron-pos-norm</output>
    </kinematic>
+
+   <aerosurface_scale name="fcs/aileron-control">
+    <input>fcs/left-aileron-pos-norm</input>
+    <range>
+     <min>-0.375</min>
+     <max>0.375</max>
+    </range>
+    <output>fcs/aileron-pos-rad</output>
+   </aerosurface_scale>
 
    <scheduled_gain name="fcs/aileron-speed-compensated">
     <input>fcs/left-aileron-pos-norm</input>
